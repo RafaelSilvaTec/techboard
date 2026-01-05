@@ -23,8 +23,10 @@
 
 /* Estilo desktop - Configurações gerais */
 body {
-    background-color: #0E1014;
-    color: #F5F5F5;
+    /* background-color: #0E1014; */
+    background-color: #ffffff;
+    /* color: #F5F5F5; */
+    color: #000000;
 }
 
 header img {
